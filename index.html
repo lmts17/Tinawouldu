@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Be My Valentine?</title>
+    <style>
+        body {
+            background-color: #ffe6f2;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 60px;
+        }
+        h1 {
+            color: #ff3377;
+            font-size: 36px;
+        }
+        button {
+            padding: 15px 30px;
+            margin: 20px;
+            font-size: 18px;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+        #yesBtn {
+            background-color: #ff6699;
+            color: white;
+        }
+        #noBtn {
+            background-color: #cccccc;
+            color: #666666;
+            cursor: not-allowed;
+        }
+        #gifContainer {
+            margin-top: 30px;
+        }
+        img {
+            max-width: 90%;
+            height: auto;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Tina, would you be my Valentine? 💘</h1>
+
+    <button id="yesBtn">Yes</button>
+    <button id="noBtn">No</button>
+
+    <div id="gifContainer"></div>
+
+    <script>
+        const noBtn = document.getElementById("noBtn");
+        const yesBtn = document.getElementById("yesBtn");
+        const gifContainer = document.getElementById("gifContainer");
+
+        noBtn.addEventListener("click", function() {
+            alert("Oops! That button doesn’t work — but you can try the *Yes*! 😄");
+        });
+
+        yesBtn.addEventListener("click", function() {
+            gifContainer.innerHTML = `
+                <h2>Yay! 💕</h2>
+                <img src="https://64.media.tumblr.com/tumblr_9fbfab67f7bba01063186c0b2b9e58f0_0ce04f75_540.gif" alt="Nick and Judy Hug">
+            `;
+        });
+    </script>
+
+</body>
+</html>
